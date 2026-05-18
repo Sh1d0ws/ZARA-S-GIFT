@@ -1,0 +1,129 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#0b0f2b,#1a0033,#000000);
+    color:white;
+    overflow-x:hidden;
+}
+
+/* NAV */
+nav{
+    text-align:center;
+    padding:20px;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    list-style:none;
+    flex-wrap:wrap;
+}
+
+nav a{
+    color:#cce6ff;
+    text-decoration:none;
+}
+
+nav a.active{
+    color:#a64dff;
+    font-weight:bold;
+}
+
+/* LAYOUT */
+.page-layout{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+    padding:40px;
+}
+
+.side-images{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.center-card{
+    max-width:500px;
+    text-align:center;
+    padding:25px;
+    background:rgba(255,255,255,0.06);
+    border-radius:20px;
+}
+
+/* PHOTO FIX ✅ */
+.photo-frame{
+    width:180px;
+    height:240px;
+    border-radius:20px;
+    overflow:hidden;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.photo-frame img{
+    width:100%;
+    height:100%;
+    object-fit:contain; /* keeps image centered and not stretched */
+}
+
+/* GALLERY */
+.card-section{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px,1fr));
+    gap:20px;
+    padding:40px;
+}
+/* GALLERY GRID (full rows) */
+.gallery-grid{
+    display:grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap:20px;
+    padding:40px;
+}
+
+/* LAST ROW CENTERED */
+.last-row{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    padding-bottom:40px;
+}
+
+
+
+/* STARS */
+.star{
+    position:fixed;
+    width:3px;
+    height:3px;
+    background:white;
+    border-radius:50%;
+    opacity:0.6;
+    animation:float 10s linear infinite;
+}
+
+@keyframes float{
+    from{transform:translateY(100vh);}
+    to{transform:translateY(-10vh);}
+}
+
+/* EMOJIS FIX ✅ */
+.emoji-float{
+    position:fixed;
+    top:100%;
+    animation:floatEmoji linear infinite;
+}
+
+@keyframes floatEmoji{
+    0%{transform:translateY(0);}
+    100%{transform:translateY(-120vh);}
+}
